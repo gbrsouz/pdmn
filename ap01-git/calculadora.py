@@ -1,2 +1,2 @@
-def domar(a, b):
+def somar(a, b):
     return a + b
